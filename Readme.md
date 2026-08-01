@@ -1,7 +1,7 @@
 # Личный проект «{{projectTitle}}»
 
 * Студент: [Дмитрий Поздеев](https://github.com/likeks).
-* Наставник [Николай Шабалин] (https://github.com/nikolai-shabalin).
+* Наставник [Николай Шабалин](https://github.com/nikolai-shabalin).
 
 ---
 
